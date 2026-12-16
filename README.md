@@ -20,6 +20,10 @@ A full-stack web application for crawling websites, extracting structured data w
 - **Role-based auth** — `user`, `admin`, `superadmin`
 - **Change detection** — compare crawl runs to identify changed content
 
+## Monitoring distributor listings
+
+If a distributor lists a 20 L container as 15 L, two consecutive crawls can return the same incorrect value. [Scraily](https://www.scraily.com/) shows how manufacturers can collect published specifications, check them against approved product data, and track when a distributor updates a listing.
+
 ---
 
 ## Tech Stack
